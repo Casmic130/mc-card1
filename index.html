@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MC Property Solutions | Digital Card</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(180deg, #020617, #050505);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 18px;
+      font-family: Arial, sans-serif;
+    }
+
+    .wrap {
+      position: relative;
+      width: min(100%, 520px);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 18px 55px rgba(0,0,0,.65);
+    }
+
+    .card {
+      width: 100%;
+      display: block;
+    }
+
+    .hotspot {
+      position: absolute;
+      display: block;
+      border-radius: 12px;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .hotspot:focus {
+      outline: 2px solid #d4af37;
+      outline-offset: 2px;
+    }
+
+    .phone    { left:  6%; top: 36.5%; width: 48%; height: 5.5%; }
+    .email    { left:  6%; top: 42.4%; width: 55%; height: 5.3%; }
+    .website  { left:  6%; top: 48.2%; width: 55%; height: 5.3%; }
+    .location { left:  6%; top: 54.0%; width: 55%; height: 5.3%; }
+    .qr       { left: 62%; top: 35.5%; width: 31%; height: 21%; }
+    .quote    { left:  6%; top: 75.5%; width: 88%; height: 7.5%; }
+  </style>
+</head>
+
+<body>
+  <main class="wrap" aria-label="MC Property Solutions digital business card">
+    <img class="card" src="card.png" alt="MC Property Solutions digital card" />
+
+    <a class="hotspot phone" href="tel:9132834002" aria-label="Call MC Property Solutions"></a>
+    <a class="hotspot email" href="mailto:mcpropertysolutions.ks@gmail.com?subject=Request%20for%20Service%20Quote" aria-label="Email MC Property Solutions"></a>
+    <a class="hotspot website" href="https://mcpropertysolutions.vercel.app/" target="_blank" rel="noopener" aria-label="Visit website"></a>
+    <a class="hotspot location" href="https://www.google.com/maps/search/?api=1&query=Kansas%20City%20KS%20and%20Surrounding%20Areas" target="_blank" rel="noopener" aria-label="Open service area"></a>
+    <a class="hotspot qr" href="https://mcpropertysolutions.vercel.app/" target="_blank" rel="noopener" aria-label="Open website"></a>
+    <a class="hotspot quote" href="https://mcpropertysolutions.vercel.app/#quote" target="_blank" rel="noopener" aria-label="Request a quote"></a>
+  </main>
+</body>
+</html>

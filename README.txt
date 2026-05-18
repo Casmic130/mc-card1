@@ -1,1 +1,1 @@
-Put your business card image in this folder and rename it to card.png
+Upload index.html and card.png to the root of your GitHub repo, then redeploy on Vercel.
